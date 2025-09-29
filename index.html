@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Deepak portfolio" />
+    <meta property="og:title" content="Deepak | Portfolio" />
+    <meta property="og:description" content="Modern, responsive developer portfolio" />
+    <meta property="og:type" content="website" />
+    <title>My Digital Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/favicon.ico" />
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="nav-left">
+                <div class="logo">MyPortfolio</div>
+                <img src="assets/profile.jpg" alt="Deepak avatar" class="nav-avatar" />
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="section home">
+        <div class="home-wrapper">
+            <div class="profile-pic-wrap fade-in">
+                <img src="assets/profile.jpg" alt="Deepak profile photo" class="profile-pic" />
+            </div>
+            <div class="home-content fade-in">
+                <h1 class="typewriter">Hello, I'm <span class="name-animate">Deepak</span></h1>
+                <p>
+                    Full Stack Developer with 4+ years of experience in designing, developing, and maintaining mobile
+                    applications, websites, and software solutions.
+                </p>
+                <a href="assets/Deepak_Kumar_Resume.pdf" download class="btn">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about fade-in">
+        <h2>About Me</h2>
+        <div class="about-wrapper">
+            <img src="/assets/profile.JPG" alt="Deepak profile photo" class="about-pic" />
+            <p>
+                Full Stack Developer with 4+ years of experience in designing, developing, and maintaining mobile
+                applications,
+                websites, and software solutions. Specialized in Angular, Ionic, Node.js, and cross-platform mobile app
+                development for the EdTech sector. Proven record of building scalable, high-performance applications
+                with
+                measurable impact — improving API response times, user engagement, and app ratings.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects fade-in">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>NNL One</h3>
+                <ul class="project-points">
+                    <li>50K+ downloads on Google Play with a 4.4★ rating</li>
+                    <li>Handles 5,000+ monthly active users</li>
+                    <li>Optimized APIs to achieve 40–70ms average response time</li>
+                    <li>Delivered an engaging, user-friendly, and bug-minimized experience for learners</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>TH Digital</h3>
+                <ul class="project-points">
+                    <li>10K+ downloads on Google Play</li>
+                    <li>Achieved API response times of 40–70ms</li>
+                    <li>Enhanced UI/UX to drive higher user retention and engagement</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>NNL Website</h3>
+                <p>
+                    A wide range of plans catering to UG to NORCET exam preparation and skill-based learning for nursing
+                    professionals.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact fade-in">
+        <h2>Contact Me</h2>
+        <form id="contact-form" novalidate>
+            <div class="form-row">
+                <input type="text" name="name" id="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-row">
+                <input type="email" name="email" id="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-row">
+                <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Deepak. All Rights Reserved.</p>
+    </footer>
+
+    <script src="logic.js" defer></script>
+</body>
+
+</html>
